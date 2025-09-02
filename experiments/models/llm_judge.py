@@ -5,7 +5,8 @@ import time
 
 import pandas as pd
 
-from .providers.openai import OpenAIProvider
+# from .providers.openai import OpenAIProvider
+from .providers.poe import PoeProvider
 
 
 class LLMJudge:
@@ -23,7 +24,7 @@ class LLMJudge:
         self.output_column = output_column
         self.question_column = question_column
         self.correct_answer_column = correct_answer_column
-        self.provider = OpenAIProvider()
+        self.provider = PoeProvider()
         self.distractors_text = (
             self._load_distractors(distractors_file) if distractors_file else ""
         )

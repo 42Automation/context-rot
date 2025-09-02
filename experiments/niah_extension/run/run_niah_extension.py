@@ -9,6 +9,7 @@ sys.path.append(os.path.join(os.path.dirname(__file__), "..", ".."))
 from models.providers.anthropic import AnthropicProvider
 from models.providers.google import GoogleProvider
 from models.providers.openai import OpenAIProvider
+from models.providers.poe import PoeProvider
 
 dotenv.load_dotenv()
 
@@ -20,9 +21,11 @@ def get_provider(provider_name: str, model_name: str = None):
         return AnthropicProvider()
     elif provider_name.lower() == "google":
         return GoogleProvider(model_name)
+    elif provider_name.lower() == "poe":
+        return PoeProvider()
     else:
         raise ValueError(
-            f"Unknown provider: {provider_name}. Available providers: openai, anthropic, google"
+            f"Unknown provider: {provider_name}. Available providers: openai, anthropic, google, poe"
         )
 
 
@@ -33,7 +36,7 @@ def main():
         "--provider",
         type=str,
         required=True,
-        choices=["openai", "anthropic", "google"],
+        choices=["openai", "anthropic", "google", "poe"],
         help="Provider to use",
     )
     parser.add_argument(
