@@ -148,12 +148,12 @@ def create_niah_prompt(haystack_with_needle: str, retrieval_question: str) -> st
 
     <document_content>
     {haystack_with_needle}
-    </document_content>
+    <document_content>
 
     Here is the user question:
     <question>
     {retrieval_question}
-    </question>
+    <question>
 
     Don't give information outside the document or repeat your findings.
     Assistant: Here is the most relevant information in the documents:
