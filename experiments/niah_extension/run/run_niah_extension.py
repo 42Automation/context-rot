@@ -1,4 +1,5 @@
 import argparse
+import datetime
 import os
 import sys
 
@@ -79,9 +80,13 @@ def main():
     try:
         provider = get_provider(args.provider, args.model_name)
 
+        timestamp = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
+        output_dir, output_file = os.path.split(args.output_path)
+        output_path_with_ts = os.path.join(output_dir, f"{timestamp}_{output_file}")
+
         provider.main(
             input_path=args.input_path,
-            output_path=args.output_path,
+            output_path=output_path_with_ts,
             input_column=args.input_column,
             output_column=args.output_column,
             model_name=args.model_name,
