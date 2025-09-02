@@ -1,6 +1,5 @@
 import concurrent.futures
 import os
-import time
 from abc import ABC, abstractmethod
 from typing import Any
 
@@ -189,6 +188,6 @@ class BaseProvider(ABC):
                 input_column,
                 output_column,
             )
-            if i < len(batches) - 1:
-                print("Waiting 60 seconds")
-                time.sleep(60)
+            # if i < len(batches) - 1:
+            #     print("Waiting 60 seconds")
+            #     time.sleep(60)
