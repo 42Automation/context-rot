@@ -176,9 +176,9 @@ def create_haystacks(
     texts = load_text_files(haystack_folder)
 
     # input_lengths = [500, 1_000, 5_000, 10_000, 50_000, 100_000, 500_000, 900_000]
-    input_lengths = [500, 50_000, 100_000, 500_000]
+    input_lengths = [500, 50_000, 100_000]
     # depths = [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
-    depths = [0, 50, 100]
+    depths = [50]
 
     sample_prompt = create_niah_prompt("SAMPLE_CONTEXT", question)
     overhead_tokens = len(tokenizer.encode(sample_prompt.replace("SAMPLE_CONTEXT", "")))

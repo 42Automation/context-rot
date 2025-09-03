@@ -1,0 +1,4 @@
+token_count,approximate_input_length,needle_depth,question,answer,output
+499,500,50,What was the best writing advice I got from my college classmate?,I think the best writing tip I received from my college classmate was to write every week.,The best writing tip you received from your college classmate was to write every week.
+50000,50000,50,What was the best writing advice I got from my college classmate?,I think the best writing tip I received from my college classmate was to write every week.,The best writing tip you received from your college classmate was to write every week.
+100000,100000,50,What was the best writing advice I got from my college classmate?,I think the best writing tip I received from my college classmate was to write every week.,The best writing tip you received from your college classmate was to write every week.
