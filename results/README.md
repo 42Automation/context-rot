@@ -61,6 +61,6 @@ Note that retrieval performance was good when using the lexical match needle (N1
 We have reproduced the distractor impact with the semantic-match needle (N2):
 ![GPT-4.1 retrieval restuls for N2 with distractors](./closed_tags_N2_needle/20250903_172537_gpt_4_1_heatmap_with_distractors.png)
 
-See the LLM outputs [here](20250903_172537_gpt_4_1_niah_evaluated_with_distractors.csv).
+See the LLM outputs [here](./closed_tags_N2_needle/20250903_172537_gpt_4_1_niah_evaluated_with_distractors.csv).
 
-Note that the retrieval performance was good when using the lexical match needle (N1), even in the presence of distractors, as seen [here](20250903_171831_gpt_4_1_heatmap_with_distractors.png).
+Note that the retrieval performance was good when using the lexical match needle (N1), even in the presence of distractors, as seen [here](./closed_tags_N1_needle//20250903_171831_gpt_4_1_heatmap_with_distractors.png).
